@@ -1,6 +1,4 @@
-### Proyecto de referencia GPF Gestión de Pedidos Farma.
-
-Aplicativo de escritorio que consiste en gestión de pedidos y compra de productos de farma/droguerías. Capaz de añadir, modifica y eliminar un cliente, asignarle cupo de crédito, reportes de pedidos y estados (Procesado/Pendiente/Rechazado/Eliminado).
+### Proyecto de referencia Gestion_Medicamentos Backend.
 
 ---
 
