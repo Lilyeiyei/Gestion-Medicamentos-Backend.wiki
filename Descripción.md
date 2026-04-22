@@ -8,4 +8,6 @@ Aplicación web que permita a los usuarios gestionar de manera eficiente el cons
 |------|-----|----|
 | Juan José Pérez Franco | jperezf1@ucentral.edu.co | Desarrollador |
 |  |  | Desarrollador |
+|  |  | Desarrollador |
+|  |  | Desarrollador |
 | Vinni |vinni9@gmail.com | Asesor |
