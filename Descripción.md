@@ -1,1 +1,3 @@
+## Descripción del sistema.
+
 Aplicación web que permita a los usuarios gestionar de manera eficiente el consumo de sus medicamentos, evitando olvidos, duplicaciones o errores en las dosis. La aplicación también incluirá una funcionalidad de recordatorio para informar a los usuarios sobre cuándo deben reclamar sus medicamentos. Además, si el usuario lo desea, podrá solicitar la entrega a domicilio de sus medicamentos a través de la EPS designada, siempre que dicha EPS ofrezca esta modalidad de servicio.
