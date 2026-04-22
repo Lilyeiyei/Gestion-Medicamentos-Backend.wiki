@@ -10,7 +10,7 @@
 
 | Nro. | Descripción |
 |-|-|
-|1.| El sistema debe permitir al cliente registrarse en el aplicativo ingresando los siguientes datos obligatorios: nombre completo, número de identificación, ciudad y dirección de residencia. El sistema debe almacenar esta información en la base de datos para permitir el uso posterior del aplicativo.|
-|2.| El sistema debe permitir al cliente iniciar sesión en el aplicativo ingresando número de identificación y contraseña previamente registrados en el sistema.|
-|3.| El sistema debe validar que el número de identificación y la contraseña ingresados por el cliente coincidan con los datos almacenados en la base de datos antes de permitir el acceso al sistema.|
-|4.| El sistema debe permitir registrar un depósito inicial de dinero por parte del cliente como garantía para habilitar su cupo de crédito dentro del sistema.|
+|1.| .|
+|2.| .|
+|3.| El sistema debe permitir registrar fórmulas médicas asociadas a un paciente, ingresando datos obligatorios como nombre del paciente, número de identificación, medicamento, dosis y fecha de la fórmula. El sistema debe validar que la fecha no sea futura y almacenar la información en la base de datos para su posterior consulta.|
+|4.| .|
