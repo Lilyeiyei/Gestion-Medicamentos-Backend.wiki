@@ -6,7 +6,7 @@
 |Juan José Pérez Franco|Juan José Pérez Franco||23/04/2026|
 | Eileen Saray Cardenas Gil | Eileen Saray Cardenas Gil ||23/04/2026|
 | Gilberto Alonso Castillo Cristancho | Gilberto Alonso Castillo Cristancho ||02/17/2026|
-| | ||02/17/2026|
+| Julian David Martinez Martinez | Julian David Martinez Martinez ||02/17/2026|
 
 | Nro. | Descripción |
 |-|-|
