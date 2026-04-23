@@ -3,4 +3,4 @@
 | [HU001](HU001) | Registrar Paciente | M | Alta | @Saray |
 | [HU002](HU002.md) | Registrar Doctor | M | Alta | @Julian  |
 | [HU003](HU003.md) | Registrar fórmula médica | M | Alta | @Juan |
-| [HU004](HU004.md) |  |  | Alta |  |
+| [HU004](HU004.md) | Registrar medicamento | M | Alta | @Gilberto |
