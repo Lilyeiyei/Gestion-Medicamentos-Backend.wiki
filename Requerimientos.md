@@ -3,8 +3,8 @@
 ***
 |Ingeniero de RQ| Usuario Funcional | Revisado | Fecha |
 |-|-|-|-|
-|Juan José Pérez Franco|Juan José Pérez Franco||02/17/2026|
-| | ||02/17/2026|
+|Juan José Pérez Franco|Juan José Pérez Franco||23/04/2026|
+| Eileen Saray Cardenas Gil | Eileen Saray Cardenas Gil ||23/04/2026|
 | | ||02/17/2026|
 | | ||02/17/2026|
 
