@@ -7,7 +7,7 @@ Aplicación web que permita a los usuarios gestionar de manera eficiente el cons
 | Integrantes| Correo | Rol |
 |------|-----|----|
 | Juan José Pérez Franco | jperezf1@ucentral.edu.co | Desarrollador |
-|  |  | Desarrollador |
+| Eileen Saray Cardenas Gil | ecardinasgecardenasg3@ucentral.edu.co | Desarrollador |
 |  |  | Desarrollador |
 |  |  | Desarrollador |
 | Vinni |vinni9@gmail.com | Asesor |
