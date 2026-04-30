@@ -9,6 +9,6 @@ Aplicación web que permita a los usuarios gestionar de manera eficiente el cons
 | Juan José Pérez Franco | jperezf1@ucentral.edu.co | Desarrollador |
 | Eileen Saray Cardenas Gil | ecardenasg3@ucentral.edu.co | Desarrollador |
 | Gilberto Alonso Castillo Cristancho | gcastilloc@ucentral.edu.co | Desarrollador |
-| Julian David Martinez Martinez | | Desarrollador |
+| Julian David Martinez Martinez | jmartinezm22@ucentral.edu.co| Desarrollador |
 | Lady Carolina Duque Delgado | lduqued@ucentral.edu.co | Desarrollador |
 | Vinni |vinni9@gmail.com | Asesor |
